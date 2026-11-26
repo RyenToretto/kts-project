@@ -20,6 +20,7 @@
     "01_typescript/**/*.ts",
     "02_testing/**/*.ts",
     "03_frontend_engineering/**/*.ts",
+    "04_framework_mastery/**/*.ts",
     "scripts/**/*.ts"
   ]
 }

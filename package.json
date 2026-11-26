@@ -8,7 +8,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "verify": "tsx scripts/verify_modules.ts 00_rxjs 01_typescript 02_testing 03_frontend_engineering",
+    "verify": "tsx scripts/verify_modules.ts 00_rxjs 01_typescript 02_testing 03_frontend_engineering 04_framework_mastery",
     "verify:file": "tsx scripts/verify_modules.ts",
     "lesson": "tsx"
   },
