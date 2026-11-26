@@ -1,16 +1,26 @@
 # kts_project 学习与代码生成规范
 
+生成或补课前，若任务是「初始化 / 补全某 `NN_xxx` 阶段」，先读取并遵循 skill：
+`.cursor/skills/ts-study-generator/SKILL.md`（含 templates / roadmap）。
+
 ## 1. 目录与文件编号（必须从 `00_` 开始）
-- 学习阶段目录置于仓库根目录，按学习阶段递增：第一阶段为 `00_rxjs`，之后 `01_`、`02_`…
+- 学习阶段目录置于仓库根目录，按学习阶段递增：第一阶段为 `00_rxjs`，之后 `01_typescript`、`02_testing`…
 - 专题子目录与脚本均按由易到难、从 `00_` 递增编号。
+- 主框架 **已锁定 React**（`04_framework_mastery`）；不要生成 Vue/Angular 平行目录。
+- 学习者起点是 **JS + ES6 基础**：讲解与课序必须由浅入深，不能默认已是资深前端。
 
 ## 2. 单个学习脚本的标准结构
-- **顶部 Docstring 注释块**：主题、难度、前置知识、多写法对比、在前端 / 状态管理 / 实时协作 / 全栈中的真实用途。
-- **多版本实现**：优先「新手直观版」与「惯用 / 进阶版」；TypeScript 严格模式；中文逐行注释。
-- **自测 + `bootstrap()`**：导出 `runTests()`（用 `assert` / `node:assert/strict`）与 `bootstrap()`；`bootstrap()` 末尾调用 `runTests()`。
-- 可用 `if (import.meta.url === pathToFileURL(process.argv[1]!).href)` 判断直接运行。
+- **顶部 Docstring 注释块**：主题、难度、前置知识、多写法对比、在前端 / 状态管理 / 工程化 / 测试中的真实用途。
+- **多版本实现**：优先「新手直观版」与「惯用 / 进阶版」；TypeScript `strict`；中文逐行注释。
+- **自测 + `bootstrap()`**：导出 `runTests()`（`node:assert/strict`）与 `bootstrap()`；`bootstrap()` 末尾调用 `runTests()`。
+- 用 `import.meta.url === pathToFileURL(process.argv[1]!).href` 判断直接运行。
 
 ## 3. 技术约定
-- 包管理：npm；运行：`tsx`；RxJS 7.x。
-- 不引入未声明的依赖；测试保持离线可跑。
-- 避免与常见包重名的文件名（如不要叫 `rxjs.ts`、`observable.ts` 单独作为包入口）。
+- 包管理：npm；运行：`tsx`；RxJS 7.x（`00_rxjs`）。
+- 新依赖必须先写入 `package.json` 再安装；测试保持离线可跑。
+- 避免与常见包重名的文件名（不要单独用 `rxjs.ts`、`react.ts` 当课文件名）。
+- 验证：`npm run verify` 或 `npx tsx scripts/verify_modules.ts <目录>`。
+
+## 4. 文档同步
+- 每个阶段有自己的 `README.md` 进度表。
+- 根 `README.md` 的「已生成」目录表与推荐表中的目录名保持一致。
