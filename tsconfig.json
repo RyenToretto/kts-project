@@ -21,6 +21,13 @@
     "02_testing/**/*.ts",
     "03_frontend_engineering/**/*.ts",
     "04_framework_mastery/**/*.ts",
+    "05_web_performance/**/*.ts",
+    "06_browser_network/**/*.ts",
+    "07_node_bff/**/*.ts",
+    "08_web_security/**/*.ts",
+    "09_css_design_system/**/*.ts",
+    "10_a11y/**/*.ts",
+    "11_typed_api/**/*.ts",
     "scripts/**/*.ts"
   ]
 }

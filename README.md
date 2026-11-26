@@ -11,6 +11,13 @@ TypeScript / 前端进阶个人学习仓库。前提：**ES6 已学完**、已�
 | [`02_testing/`](./02_testing/README.md) | 阶段 3 | 单元/假时钟/Mock/Testing Library/React 组件测/POM，**总课数 8** |
 | [`03_frontend_engineering/`](./03_frontend_engineering/README.md) | 阶段 4 | Vite/环境变量/分包/Lint/monorepo 思想，**总课数 5** |
 | [`04_framework_mastery/`](./04_framework_mastery/README.md) | 阶段 5 | React：JSX→Hooks→路由→RxJS 边界→窗口化，**总课数 10** |
+| [`05_web_performance/`](./05_web_performance/README.md) | 阶段 6 | Web Vitals / 长任务 / 关键路径 / 缓存预算，**总课数 4** |
+| [`06_browser_network/`](./06_browser_network/README.md) | 阶段 7 | Fetch / 缓存·CORS / 鉴权存储 / 离线冲突，**总课数 4** |
+| [`07_node_bff/`](./07_node_bff/README.md) | 阶段 8 | BFF 路由 / 中间件 / 下游代理 / 发布探针，**总课数 4** |
+| [`08_web_security/`](./08_web_security/README.md) | 阶段 9 | XSS / CSRF·Cookie / CSP / 依赖审计，**总课数 4** |
+| [`09_css_design_system/`](./09_css_design_system/README.md) | 阶段 10 | Token / Layers / 容器查询 / 主题，**总课数 4** |
+| [`10_a11y/`](./10_a11y/README.md) | 阶段 11 | 语义 HTML / 焦点键盘 / ARIA / a11y 测试，**总课数 4** |
+| [`11_typed_api/`](./11_typed_api/README.md) | 阶段 12 | 类型化 REST / 运行时校验 / 规范化 / tRPC 思想，**总课数 4** |
 
 ## 环境
 
