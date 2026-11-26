@@ -18,6 +18,7 @@
   "include": [
     "00_rxjs/**/*.ts",
     "01_typescript/**/*.ts",
+    "02_testing/**/*.ts",
     "scripts/**/*.ts"
   ]
 }

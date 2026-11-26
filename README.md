@@ -8,6 +8,7 @@ TypeScript / 前端进阶个人学习仓库。前提：**ES6 已学完**、已�
 | --- | --- | --- |
 | [`00_rxjs/`](./00_rxjs/README.md) | 阶段 1 | RxJS 从 Observable 到 Store / 高级场景，**总课数 15** |
 | [`01_typescript/`](./01_typescript/README.md) | 阶段 2 | TypeScript 从基础注解到泛型/工具类型/可辨识联合 Store，**总课数 12** |
+| [`02_testing/`](./02_testing/README.md) | 阶段 3 | 单元/假时钟/Mock/Testing Library/React 组件测/POM，**总课数 8** |
 
 ## 环境
 
