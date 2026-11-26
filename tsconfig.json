@@ -19,6 +19,7 @@
     "00_rxjs/**/*.ts",
     "01_typescript/**/*.ts",
     "02_testing/**/*.ts",
+    "03_frontend_engineering/**/*.ts",
     "scripts/**/*.ts"
   ]
 }
