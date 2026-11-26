@@ -15,5 +15,9 @@
     "noEmit": true,
     "types": ["node"]
   },
-  "include": ["00_rxjs/**/*.ts", "scripts/**/*.ts"]
+  "include": [
+    "00_rxjs/**/*.ts",
+    "01_typescript/**/*.ts",
+    "scripts/**/*.ts"
+  ]
 }

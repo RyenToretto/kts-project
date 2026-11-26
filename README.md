@@ -7,19 +7,22 @@ TypeScript / 前端进阶个人学习仓库。前提：**ES6 已学完**、已�
 | 路径 | 阶段 | 内容 |
 | --- | --- | --- |
 | [`00_rxjs/`](./00_rxjs/README.md) | 阶段 1 | RxJS 从 Observable 到 Store / 高级场景，**总课数 15** |
+| [`01_typescript/`](./01_typescript/README.md) | 阶段 2 | TypeScript 从基础注解到泛型/工具类型/可辨识联合 Store，**总课数 12** |
 
 ## 环境
 
 ```bash
 cd kts-project
 npm install
-npm run verify          # 验证 00_rxjs 全部脚本
+npm run verify          # 验证已生成阶段全部脚本
 npx tsx 00_rxjs/00_observables/00_cold_hot_observable.ts   # 单课运行
+npx tsx scripts/verify_modules.ts 01_typescript            # 只验某一阶段
 ```
 
 - Node.js >= 20
-- 依赖：`rxjs`；运行：`tsx`（无需先 `tsc`）
+- 依赖：`rxjs`；运行：`tsx`（无需先 `tsc`）；TypeScript `strict`
 - 每个脚本含中文注释、`runTests()` 断言、`bootstrap()` 演示入口
+- IDE 推荐 WebStorm / Cursor 打开**仓库根目录**
 
 ## 一、ES6 之后还该学什么（推荐度从高到低）
 
